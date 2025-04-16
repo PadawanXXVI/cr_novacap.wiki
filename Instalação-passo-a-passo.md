@@ -19,6 +19,7 @@ Esta página descreve como instalar e executar o sistema da Central de Relaciona
 ```bash
 git clone https://github.com/PadawanXXVI/cr_novacap.git
 cd cr_novacap
+```
 
 ---
 
