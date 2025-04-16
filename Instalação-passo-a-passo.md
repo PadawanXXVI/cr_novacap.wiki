@@ -41,6 +41,7 @@ venv\Scripts\activate
 
 ```bash
 pip install -r requirements.txt
+```
 
 🔑 4. Configurar o arquivo .env
 
