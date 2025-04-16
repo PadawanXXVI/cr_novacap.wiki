@@ -98,6 +98,5 @@ Para iniciar o desenvolvimento, consulte o [README.md](https://github.com/Padawa
 ---
 
 📌 Última atualização: abril de 2025
+
 ✍️ Autor: Anderson de Matos Guimarães
-
-
